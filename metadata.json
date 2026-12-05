@@ -1,0 +1,6 @@
+{
+  "name": "FraudLens — Credit Card Fraud Detection",
+  "description": "Automated credit card fraud detection workbench comparing Logistic Regression, Random Forest, and Isolation Forest across imbalanced datasets.",
+  "requestFramePermissions": [],
+  "majorCapabilities": []
+}
